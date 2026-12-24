@@ -11,6 +11,7 @@ body {
     height: 100vh;
     display: grid;
     place-items: center;
+    background-color: #ebf1ff;
 }
 
 .result-summary {
@@ -24,4 +25,146 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
+    width: 350px;
+    border-radius: 30px;
 }
+
+.result-summary-left .result-heading {
+    color: #c8c7ff;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.result-summary-left .score {
+    background: linear-gradient(
+    180deg,
+    hsla(256, 72%, 46%, 1) 0%,
+    hsla(241, 72%, 46%, 0) 100%);
+    padding: 3rem;
+    border-radius: 50%;
+    margin: 2rem 0;
+}
+
+.result-summary-left .score span {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    padding: 0 1rem;
+}
+
+.result-summary-left .score p {
+    color: #887bff;
+    font-weight: 700;
+}
+
+.result-texts h3 {
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+.result-texts p {
+    color: #c8c7ff;
+    width: 220px;
+    margin-top: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+/* Summary Side */
+
+.result-summary-right {
+    background-color: #ffffff;
+    width: 350px;
+}
+
+.result-summary-right h3 {
+    margin: 1.5rem 2rem;
+    font-size: 1.5rem;
+    color: #303b5a;
+}
+
+.report-card {
+    margin: 1.5rem 2rem;
+}
+
+.report-card .subject-1, .subject-2, .subject-3, .subject-4{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Subject background */
+
+.report-card .subject-1 {
+    background-color: #fff6f7;
+    padding: 0.8rem 0.5rem;
+    border-radius: 10px;
+}
+
+.report-card .subject-2 {
+    background-color: #fffaf4;
+    padding: 0.8rem 0.5rem;
+    margin: 0.8rem 0;
+    border-radius: 10px;
+}
+.report-card .subject-3 {
+    background-color: #f2fdf9;
+    padding: 0.8rem 0.5rem;
+    margin: 0.8rem 0;
+    border-radius: 10px;
+}
+.report-card .subject-4 {
+    background-color: #f4f4fe;
+    padding: 0.8rem 0.5rem;
+    margin: 0.8rem 0;
+    border-radius: 10px;
+}
+
+/* End */
+
+/* Subject image icons */
+
+.report-card .subject-1 img {
+    margin: 0 10px;    
+}
+
+.report-card .subject-2 img {
+    margin: 0 10px;    
+}
+
+.report-card .subject-3 img {
+    margin: 0 10px;    
+}
+
+.report-card .subject-4 img {
+    margin: 0 10px;    
+}
+
+/* End */
+
+.report-card .subject-1 .subject {
+    color: #ff5757;
+    font-weight: 500;
+}
+
+
+
+.report-card .subject-score {
+    color: #303b5a;
+    font-weight: 700;
+}
+
+.report-card .subject-1 span {
+    color: #a5a5a4;
+}
+.report-card .subject-2 span {
+    color: #a5a5a4;
+}
+.report-card .subject-3 span {
+    color: #a5a5a4;
+}
+.report-card .subject-4 span {
+    color: #a5a5a4;
+}
+
+/* End */

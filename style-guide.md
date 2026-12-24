@@ -23,8 +23,8 @@ The designs were created to the following widths:
 - Light slate blue (background): hsl(252, 100%, 67%) #7857ff
 - Light royal blue (background): hsl(241, 81%, 54%) #2e2be9
 
-- Violet blue (circle): hsla(256, 72%, 46%, 1)
-- Persian blue (circle): hsla(241, 72%, 46%, 0)
+- Violet blue (circle): hsla(256, 72%, 46%, 1) #4e21cafb
+- Persian blue (circle): hsla(241, 72%, 46%, 0) #2421ca00
 
 
 
