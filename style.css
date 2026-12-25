@@ -168,3 +168,23 @@ body {
 }
 
 /* End */
+
+/* Continue button */
+
+    #continue-btn { 
+        display: grid;
+        place-items: center;
+     }
+
+    #continue-btn button{
+        padding: 1rem 4rem;
+        margin-top: 2rem;
+        border: none;
+        background-color: #303b5a;
+        color: #fff;
+        font-size: 18px;
+        border-radius: 25px;
+        cursor: pointer;
+    }
+
+/* End */
