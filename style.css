@@ -16,6 +16,7 @@ body {
 
 .result-summary {
     display: flex;
+    position: relative;
 }
 
 .result-summary-left {
@@ -27,13 +28,15 @@ body {
     text-align: center;
     width: 350px;
     border-radius: 30px;
+    z-index: 2;
+    margin-right: 300px;
 }
 
 .result-summary-left .result-heading {
     color: #c8c7ff;
     margin-top: 2rem;
     margin-bottom: 1rem;
-    font-size: 1.5rem;
+    font-size: 1.4rem;
 }
 
 .result-summary-left .score {
@@ -47,7 +50,7 @@ body {
 }
 
 .result-summary-left .score span {
-    font-size: 3.5rem;
+    font-size: 4rem;
     font-weight: 700;
     color: #ffffff;
     padding: 0 1rem;
@@ -60,7 +63,7 @@ body {
 
 .result-texts h3 {
     color: #fff;
-    font-size: 1.5rem;
+    font-size: 1.8rem;
 }
 
 .result-texts p {
@@ -74,49 +77,60 @@ body {
 
 .result-summary-right {
     background-color: #ffffff;
-    width: 350px;
+    width: 450px;
+    height: 496px;
+    border-radius: 0px 30px 30px 0px;
+    position: absolute;
+    left: 280px;
 }
 
 .result-summary-right h3 {
-    margin: 1.5rem 2rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    margin-left: 7rem;
     font-size: 1.5rem;
     color: #303b5a;
 }
 
 .report-card {
-    margin: 1.5rem 2rem;
+    margin-left: 7rem;
+    margin-right: 2rem;
 }
 
 .report-card .subject-1, .subject-2, .subject-3, .subject-4{
     display: flex;
-    justify-content: space-between;
     align-items: center;
+}
+
+ .item-right {
+    margin-left: auto;
 }
 
 /* Subject background */
 
 .report-card .subject-1 {
     background-color: #fff6f7;
-    padding: 0.8rem 0.5rem;
+    padding: 1rem 1rem;
     border-radius: 10px;
+    margin-bottom: 1.5rem;
 }
 
 .report-card .subject-2 {
     background-color: #fffaf4;
-    padding: 0.8rem 0.5rem;
-    margin: 0.8rem 0;
+    padding: 1rem 0.5rem;
+    margin: 1rem 0;
     border-radius: 10px;
 }
 .report-card .subject-3 {
     background-color: #f2fdf9;
-    padding: 0.8rem 0.5rem;
-    margin: 0.8rem 0;
+    padding: 1rem 0.5rem;
+    margin: 1rem 0;
     border-radius: 10px;
 }
 .report-card .subject-4 {
     background-color: #f4f4fe;
-    padding: 0.8rem 0.5rem;
-    margin: 0.8rem 0;
+    padding: 1rem 0.5rem;
+    margin: 1rem 0;
     border-radius: 10px;
 }
 
@@ -147,6 +161,21 @@ body {
     font-weight: 500;
 }
 
+.report-card .subject-2 .subject {
+    color: #ffb01f;
+    font-weight: 500;
+}
+
+.report-card .subject-3 .subject {
+    color: #00bd91;
+    font-weight: 500;
+}
+
+.report-card .subject-4 .subject {
+    color: #1125d4;
+    font-weight: 500;
+}
+
 
 
 .report-card .subject-score {
@@ -174,15 +203,17 @@ body {
     #continue-btn { 
         display: grid;
         place-items: center;
+        margin-left: 5rem;
      }
 
     #continue-btn button{
-        padding: 1rem 4rem;
-        margin-top: 2rem;
+        padding: 1rem 6.5rem;
+        margin-top: 1rem;
         border: none;
         background-color: #303b5a;
         color: #fff;
-        font-size: 18px;
+        font-size: 16px;
+        font-weight: 600;
         border-radius: 25px;
         cursor: pointer;
     }
