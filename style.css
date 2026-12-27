@@ -219,3 +219,136 @@ body {
     }
 
 /* End */
+
+/* Responsive design */
+
+@media screen and (max-width: 644px){
+    .result-summary{
+        display: flex;
+        flex-direction: column;
+        width: 350px;
+        z-index: 2;
+    }
+    
+    .result-summary-left .result-heading {
+
+        margin-top: 2rem;
+        margin-bottom: .2rem;
+        font-size: 1.3rem;
+    }
+
+    .result-summary-left .score {
+        background: linear-gradient(
+        180deg,
+        hsla(256, 72%, 46%, 1) 0%,
+        hsla(241, 72%, 46%, 0) 100%);
+        padding: 1.6rem;
+        border-radius: 50%;
+        margin: 2rem 0;
+    }
+
+    .result-summary-right{
+        position: static;
+        width: 350px;
+        border-radius: 30px;
+        margin-bottom: 2rem;
+    }
+    .report-card {
+        margin: 0 2rem;
+    }
+    .result-summary-right h3 {
+        margin: 2rem 2rem;
+        color: #303b5a;
+    }
+    #continue-btn { 
+        margin: 0 0;
+     }
+}
+
+@media screen and (max-width: 340px){
+    .result-summary-left {
+         border-radius: 0 0 30px 30px;
+    }
+    .result-summary-right{
+        border-radius: 0;
+    }
+    /* .result-summary-left {
+        padding: 0 100px;
+    } */
+    .result-summary-left .result-texts{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .result-summary-left .result-texts p {
+        width: 77%;
+        font-size: 17px;
+    }
+
+    /* Button */
+    #continue-btn button{ 
+        font-size: 18px;
+     }
+    
+
+    /* End */
+
+
+    /* Subject spacing */
+
+    .report-card .subject-1 {
+        padding: 1.2rem 1rem;
+        margin-bottom: 1rem;
+    }
+    .report-card .subject-2 {
+        padding: 1.2rem 1rem;
+        margin-bottom: 1rem;
+    }
+    .report-card .subject-3 {
+        padding: 1.2rem 1rem;
+        margin-bottom: 1rem;
+    }
+    .report-card .subject-4 {
+        padding: 1.2rem 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .report-card .subject-1 img {
+        margin-right: 10px;
+        margin-left: 0px;
+    }
+    .report-card .subject-2 img {
+        margin-right: 10px;
+        margin-left: 0px;
+    }
+    .report-card .subject-3 img {
+        margin-right: 10px;
+        margin-left: 0px;
+    }
+    .report-card .subject-4 img {
+        margin-right: 10px;
+        margin-left: 0px;
+    }
+    .report-card .subject-1 p {
+        font-size: 17px;
+    }
+    .report-card .subject-2 p {
+        font-size: 17px;
+    }
+    .report-card .subject-3 p {
+        font-size: 17px;
+    }
+    .report-card .subject-4 p {
+        font-size: 17px;
+    }
+
+
+    /* End */
+
+
+    footer {
+        margin: 0 1.5rem;
+        padding-bottom: 2rem;
+    }
+}
